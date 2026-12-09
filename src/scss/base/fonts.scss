@@ -1,0 +1,17 @@
+@use "../utils/" as *;
+
+@font-face {
+  font-family: $font-primary;
+  src: $font-source;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Kudryashev Display Sans";
+  src: $font-source-kudryashev;
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

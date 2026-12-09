@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="/shared/favicon.ico" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Editorial horizontal scroll showcase featuring interactive photograph transitions and Lenis smooth scrolling."
+    />
+    <link rel="stylesheet" href="/src/scss/index.scss" />
+    <meta name="author" content="Ibrahim Raimi" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <title>Horizontal Scroll</title>
+  </head>
+  <body class="loading">
+    <nav class="nav" aria-label="Site navigation">
+      <div class="nav__group">
+        <div class="nav__name" nav-anim>
+          Ibrahim <br />
+          Raimi
+        </div>
+
+        <div class="nav__desc" nav-anim>
+          Horizontal Scroll
+          <br />
+          <a
+            href="https://github.com/thisstudiohq/008-horizontal-scroll"
+            class="link link--metis"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View source code on GitHub (opens in a new tab)"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <div class="cursor" data-cursor="container" aria-hidden="true">
+        <div class="cross__button" aria-hidden="true"></div>
+      </div>
+
+      <div class="scroll__wrapper" data-scroll="wrapper">
+        <section
+          class="scroll__content"
+          data-scroll="content"
+          aria-label="Editorial photograph gallery"
+        >
+          <div class="gallery" role="region" aria-label="Photographs">
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 1: Confidence and Charisma"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/1.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Confidence and Charisma"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 2: Wisdom and Intellect"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/2.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Wisdom and Intellect"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 3: Silhouette and Mystique"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/3.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Silhouette and Mystique"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 4: Elegance and Devotion"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/4.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Elegance and Devotion"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 5: Resilience and Passion"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/5.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Resilience and Passion"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 6: Serenity and Intuition"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/6.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Serenity and Intuition"
+                />
+              </div>
+            </div>
+            <div
+              class="gallery__image"
+              data-gallery="image-wrapper"
+              role="button"
+              tabindex="0"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-label="View photograph 7: Infinity and Legacy"
+            >
+              <div class="image__container" data-gallery="image">
+                <img
+                  src="/shared/images/7.jpg"
+                  loading="lazy"
+                  sizes="(max-width: 767px) 100vw, 900px"
+                  alt="Editorial photograph representing Infinity and Legacy"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <section
+        class="section__content is-hidden"
+        data-content="section"
+        aria-label="Photograph details view"
+      >
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Confidence and Charisma"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Confidence and Charisma"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">CONFIDENCE</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">CHARISMA</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">CHARM</div>
+              <div class="paragraph">
+                Sharp wit, warm smile, a magnetic presence. He walks in, and the
+                room seems to pause, captivated by his quiet strength.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">PRESENCE</div>
+              <div class="paragraph">
+                Striking confidence, captivating charm, and elegance in every
+                glance. A timeless blend of poise and presence, effortlessly
+                charismatic.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/1.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Confidence and Charisma"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Wisdom and Intellect"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Wisdom and Intellect"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">WISDOM</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">INTELLECT</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">BRILLIANCE</div>
+              <div class="paragraph">
+                Quick mind, deep thoughts, a scholarly presence. His ideas
+                illuminate the room, guided by penetrating insight.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">SERENITY</div>
+              <div class="paragraph">
+                Deep understanding, thoughtful insights, and clarity in every
+                word. A masterful blend of experience and intuition, naturally
+                enlightening.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/2.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Wisdom and Intellect"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Silhouette and Mystique"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Silhouette and Mystique"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">SILHOUETTE</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">MYSTIQUE</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">ENIGMA</div>
+              <div class="paragraph">
+                Veiled in shadow, sculpted by gentle light. An understated allure
+                that hints at stories untold and worlds waiting to be explored.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">AURA</div>
+              <div class="paragraph">
+                A delicate balance of subtlety and drama. Every contour whispers
+                refinement, commanding attention without uttering a single sound.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/3.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Silhouette and Mystique"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Elegance and Devotion"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Elegance and Devotion"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">ELEGANCE</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">DEVOTION</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">GRACE</div>
+              <div class="paragraph">
+                Poised with purposeful stillness, embodying timeless beauty.
+                Movement suspended in time, carrying an air of quiet nobility.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">HARMONY</div>
+              <div class="paragraph">
+                Pure lines and soft contrast intertwine seamlessly. A celebration
+                of gentle confidence and the quiet power of understated luxury.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/4.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Elegance and Devotion"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Resilience and Passion"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Resilience and Passion"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">RESILIENCE</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">PASSION</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">VALOR</div>
+              <div class="paragraph">
+                Fierce determination carved into calm resolve. Weathering every
+                storm with unyielding spirit and steadfast conviction.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">VITALITY</div>
+              <div class="paragraph">
+                An undeniable fire burning beneath a serene exterior. Energy
+                channelled into deliberate grace, vibrant and undeniably alive.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/5.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Resilience and Passion"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Serenity and Intuition"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Serenity and Intuition"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">SERENITY</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">INTUITION</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">CLARITY</div>
+              <div class="paragraph">
+                Still waters reflecting an unclouded horizon. A tranquil gaze that
+                sees through turbulence into the heart of things.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">BALANCE</div>
+              <div class="paragraph">
+                Where inner calm meets outer composure. Finding stillness in motion
+                and profound peace in the simplicity of the present.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/6.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Serenity and Intuition"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          class="content is-hidden"
+          data-content="details"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Details: Infinity and Legacy"
+        >
+          <div
+            class="content__wrapper"
+            data-content="details-wrapper"
+            role="button"
+            tabindex="0"
+            aria-label="Close details for Infinity and Legacy"
+          >
+            <div class="content__title-top" data-content="text-top">
+              <div class="title-big">INFINITY</div>
+            </div>
+            <div class="content__title-bottom" data-content="text-bottom">
+              <div class="title-big">LEGACY</div>
+            </div>
+            <div class="content__text-left" data-content="text-left">
+              <div class="title-small">ETERNITY</div>
+              <div class="paragraph">
+                Moments captured that transcend fleeting trends. An enduring
+                imprint etched in silver halide and eternal memory.
+              </div>
+            </div>
+            <div class="content__text-right" data-content="text-right">
+              <div class="title-small">HERITAGE</div>
+              <div class="paragraph">
+                Rooted in profound craft, reaching into future horizons. The
+                culmination of a visual journey that echoes long after the light fades.
+              </div>
+            </div>
+            <div class="image__container" data-content="image">
+              <img
+                src="/shared/images/7.jpg"
+                loading="lazy"
+                sizes="50vw"
+                alt="Infinity and Legacy"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script type="module" src="/src/js/index.js"></script>
+  </body>
+</html>
